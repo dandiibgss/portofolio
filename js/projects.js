@@ -21,12 +21,15 @@ const PROFILE = {
     { name: "HTML", abbr: "H", color: "#E34F26" },
     { name: "CSS", abbr: "C", color: "#1572B6" },
     { name: "JavaScript", abbr: "JS", color: "#F7DF1E", dark: true },
+    { name: "UI/UX Design", abbr: "UX", color: "#A259FF" },
+    { name: "Desain Grafis", abbr: "DG", color: "#FF9A00" },
+    { name: "Augmented Reality", abbr: "AR", color: "#00B8D9" },
+    { name: "Visual Novel", abbr: "VN", color: "#E91E63" },
   ],
   // Tools di About. file = nama file di assets/tolkit
   tools: [
     { name: "Figma", file: "Download Figma Logo Icon Figma App Editable Transparent Background Premium Social Media Design for Digital Download_.jpg" },
     { name: "VS Code", file: "Visual Studio Code - Download and install on Windows _ Microsoft Store.jpg" },
-    { name: "Illustrator", file: "illustrator.png" },
   ],
   contact: {
     email: "dandiisetiawan32@gmail.com",
