@@ -21,10 +21,6 @@ const PROFILE = {
     { name: "HTML", abbr: "H", color: "#E34F26" },
     { name: "CSS", abbr: "C", color: "#1572B6" },
     { name: "JavaScript", abbr: "JS", color: "#F7DF1E", dark: true },
-    { name: "UI/UX Design", abbr: "UX", color: "#A259FF" },
-    { name: "Desain Grafis", abbr: "DG", color: "#FF9A00" },
-    { name: "Augmented Reality", abbr: "AR", color: "#00B8D9" },
-    { name: "Visual Novel", abbr: "VN", color: "#E91E63" },
   ],
   // Tools di About. file = nama file di assets/tolkit
   tools: [
